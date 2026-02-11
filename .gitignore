@@ -1,0 +1,94 @@
+# =====================
+# Python
+# =====================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# =====================
+# IDEs and Editors
+# =====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# =====================
+# Jupyter Notebook
+# =====================
+.ipynb_checkpoints/
+*.ipynb
+
+# =====================
+# Logs and Databases
+# =====================
+*.log
+*.sqlite
+*.db
+
+# =====================
+# Environment variables
+# =====================
+.env
+.env.local
+
+# =====================
+# Model files (large binaries)
+# =====================
+*.pkl
+*.pth
+*.h5
+*.onnx
+models/
+
+# =====================
+# Results (can be regenerated)
+# =====================
+results/
+results_custom/
+
+# =====================
+# Temporary files
+# =====================
+tmp/
+temp/
+*.tmp
+
+# =====================
+# Documentation source (PDF version uploaded instead)
+# =====================
+# analysis.md is ignored, analysis.pdf should be tracked
+analysis.md
+FINAL_COMPARISON.md
+LSTM_GRU_ANALYSIS.md
+REGIONAL_ANALYSIS_REPORT.md
+
+# Markdown files in results (keep only figures)
+results/**/*.md
+
+# =====================
+# Keep these directories/files
+# =====================
+# data/ - KEEP (small dataset, as requested)
+# analysis.pdf - KEEP (PDF version should be tracked)
+# README.md - KEEP (already tracked)
+# requirements.txt - KEEP (already tracked)
